@@ -20,7 +20,7 @@ const Attending = () => {
                 href="/register"
                 className="inline-flex items-center justify-center rounded-lg bg-linear-to-r from-[#D4A017] to-[#B8860B] px-8 py-3.5 text-sm font-semibold tracking-wide text-white transition-opacity hover:opacity-90"
             >
-                Register to get a ticket
+                Register your attendance
             </Link>
         </section>
     );
